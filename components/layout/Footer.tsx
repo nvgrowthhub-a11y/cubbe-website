@@ -54,7 +54,7 @@ export default function Footer() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={siteConfig.logo} alt="CUBBE Logo" className="h-10 w-auto object-contain" />
           </Link>
-          <p className="text-sm text-on-surface-variant leading-relaxed max-w-sm">
+<p className="text-sm text-white/80 leading-relaxed max-w-sm">
             {siteConfig.description}
           </p>
           
@@ -98,18 +98,18 @@ export default function Footer() {
             </a>
           </div>
 
-          <div className="pt-2 text-xs text-outline space-y-1">
+          <div className="pt-2 text-xs text-white/70 space-y-1">
             <p>Center for Brain Behavior Emotion LLP</p>
             <p>Registration & Clinical Practice Compliant</p>
           </div>
         </div>
 
         {/* Column 1: Services */}
-        <div>
-          <h4 className="text-xs font-bold uppercase tracking-wider text-primary mb-4 font-jakarta">
+        <div><h4 className="text-xs font-bold uppercase tracking-wider text-white mb-4 font-jakarta">
+          
             Divisions & Services
           </h4>
-          <ul className="space-y-2.5 text-sm text-on-surface-variant">
+          <ul className="space-y-2.5 text-sm text-white/80">
             <li>
               <Link href="/services/child-care" className="hover:text-primary hover:translate-x-1 inline-block transition-transform duration-200">
                 Child Care (0-20 yrs)
@@ -145,10 +145,10 @@ export default function Footer() {
 
         {/* Column 2: Quick Links */}
         <div>
-          <h4 className="text-xs font-bold uppercase tracking-wider text-primary mb-4 font-jakarta">
+          <h4 className="text-xs font-bold uppercase tracking-wider text-white mb-4 font-jakarta">
             Explore CUBBE
           </h4>
-          <ul className="space-y-2.5 text-sm text-on-surface-variant">
+          <ul className="space-y-2.5 text-sm text-white/80">
             <li>
               <Link href="/about" className="hover:text-primary hover:translate-x-1 inline-block transition-transform duration-200">
                 Who We Are
@@ -184,24 +184,24 @@ export default function Footer() {
 
         {/* Column 3: Contact & Visit */}
         <div>
-          <h4 className="text-xs font-bold uppercase tracking-wider text-primary mb-4 font-jakarta">
+          <h4 className="text-xs font-bold uppercase tracking-wider text-white mb-4 font-jakarta">
             Visit & Contact
           </h4>
-          <ul className="space-y-3 text-sm text-on-surface-variant">
+          <ul className="space-y-3 text-sm text-white/80">
             <li className="flex items-start gap-2.5">
-              <MapPin className="w-4 h-4 text-primary shrink-0 mt-1" />
+              <MapPin className="w-4 h-4 text-white shrink-0 mt-1" />
               <span>{siteConfig.address.full}</span>
             </li>
             <li className="flex items-center gap-2.5">
-              <Phone className="w-4 h-4 text-primary shrink-0" />
+              <Phone className="w-4 h-4 text-white shrink-0" />
               <a href={`tel:${siteConfig.phoneRaw}`} className="hover:text-primary">{siteConfig.phone}</a>
             </li>
             <li className="flex items-center gap-2.5">
-              <Mail className="w-4 h-4 text-primary shrink-0" />
+              <Mail className="w-4 h-4 text-white shrink-0" />
               <a href={`mailto:${siteConfig.email}`} className="hover:text-primary break-all">{siteConfig.email}</a>
             </li>
             <li className="flex items-start gap-2.5">
-              <Clock className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+              <Clock className="w-4 h-4 text-white shrink-0 mt-0.5" />
               <span className="text-xs">{siteConfig.workingHours}</span>
             </li>
             <li className="pt-1">
@@ -209,7 +209,7 @@ export default function Footer() {
                 href={siteConfig.googleMapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-xs font-bold text-primary hover:underline inline-flex items-center gap-1"
+                className="text-xs font-bold text-white hover:text-white/80 hover:underline inline-flex items-center gap-1"
               >
                 <span>Get Directions on Google Maps</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -220,22 +220,39 @@ export default function Footer() {
       </div>
 
       {/* Bottom Legal Bar */}
-      <div className="border-t border-outline-variant/20 bg-surface-container-low/50 py-6 px-gutter">
-        <div className="max-w-container-max mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-on-surface-variant">
-          <p>© {new Date().getFullYear()} CUBBE Developmental Health. All rights reserved.</p>
-          <div className="flex items-center gap-6">
-            <Link href="/privacy-policy" className="hover:text-primary transition-colors">
-              Privacy Policy
-            </Link>
-            <Link href="/terms" className="hover:text-primary transition-colors">
-              Terms of Service
-            </Link>
-            <Link href="/contact" className="hover:text-primary transition-colors">
-              Contact Us
-            </Link>
-          </div>
-        </div>
-      </div>
+<div className="border-t border-white/20 bg-[#00594F] py-6 px-gutter">
+  <div className="max-w-container-max mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white">
+
+    <p>
+      © {new Date().getFullYear()} CUBBE Developmental Health. All rights reserved.
+    </p>
+
+    <div className="flex items-center gap-6">
+
+      <Link
+        href="/privacy-policy"
+        className="text-white hover:text-white/80 transition-colors"
+      >
+        Privacy Policy
+      </Link>
+
+      <Link
+        href="/terms"
+        className="text-white hover:text-white/80 transition-colors"
+      >
+        Terms of Service
+      </Link>
+
+      <Link
+        href="/contact"
+        className="text-white hover:text-white/80 transition-colors"
+      >
+        Contact Us
+      </Link>
+
+    </div>
+  </div>
+</div>
     </footer>
   );
 }

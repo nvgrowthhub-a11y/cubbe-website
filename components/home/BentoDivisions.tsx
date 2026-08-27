@@ -7,17 +7,17 @@ import { Baby, Brain, School, Building2, ArrowRight } from "lucide-react";
 
 export default function BentoDivisions() {
   return (
-    <section className="py-20 bg-surface">
+    <section className="py-20 bg-[#00594F] text-white">
       <div className="max-w-container-max mx-auto px-gutter flex flex-col gap-12">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto flex flex-col gap-3">
-          <span className="text-xs font-bold text-primary uppercase tracking-wider bg-primary/10 px-3.5 py-1.5 rounded-full w-max mx-auto border border-primary/15">
+          <span className="text-xs font-bold text-white uppercase tracking-wider bg-white/10 px-3.5 py-1.5 rounded-full w-max mx-auto border border-white/20">
             Integrated Framework
           </span>
-          <h2 className="text-3xl md:text-4xl font-bold font-manrope text-on-surface">
+          <h2 className="text-3xl md:text-4xl font-bold font-manrope text-white">
             Our Major Divisions
           </h2>
-          <p className="text-base text-on-surface-variant">
+          <p className="text-base text-white/80">
             Comprehensive care spanning early childhood interventions to adult rehabilitation and institutional wellness.
           </p>
         </div>
