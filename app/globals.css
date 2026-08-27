@@ -1,83 +1,171 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #004349;
-  --color-on-primary: #ffffff;
-  --color-primary-container: #0d5c63;
-  --color-on-primary-container: #90d2da;
-  --color-primary-fixed: #abeef6;
-  --color-primary-fixed-dim: #8fd1d9;
-  --color-on-primary-fixed: #002023;
-  --color-on-primary-fixed-variant: #004f55;
-  --color-inverse-primary: #8fd1d9;
+  /* =========================================
+     PRIMARY BRAND COLORS
+     ========================================= */
 
-  --color-secondary: #516161;
-  --color-on-secondary: #ffffff;
-  --color-secondary-container: #d4e6e5;
-  --color-on-secondary-container: #576867;
-  --color-secondary-fixed: #d4e6e5;
-  --color-secondary-fixed-dim: #b8cac9;
-  --color-on-secondary-fixed: #0e1e1e;
-  --color-on-secondary-fixed-variant: #3a4a49;
+  --color-primary: #00594F;
+  --color-on-primary: #FFFFFF;
 
-  --color-tertiary: #5c310d;
-  --color-on-tertiary: #ffffff;
-  --color-tertiary-container: #784722;
-  --color-on-tertiary-container: #fcb88a;
-  --color-tertiary-fixed: #ffdcc6;
-  --color-tertiary-fixed-dim: #fcb889;
-  --color-on-tertiary-fixed: #301400;
-  --color-on-tertiary-fixed-variant: #693b17;
+  --color-primary-container: #006B60;
+  --color-on-primary-container: #B8E3DC;
 
-  --color-surface: #f8fafa;
-  --color-surface-dim: #d8dada;
-  --color-surface-bright: #f8fafa;
-  --color-surface-variant: #e1e3e3;
-  --color-surface-container-lowest: #ffffff;
-  --color-surface-container-low: #f2f4f4;
-  --color-surface-container: #eceeee;
-  --color-surface-container-high: #e6e8e8;
-  --color-surface-container-highest: #e1e3e3;
-  --color-surface-tint: #20686f;
+  --color-primary-fixed: #B8E3DC;
+  --color-primary-fixed-dim: #8FCFC5;
 
-  --color-on-surface: #191c1d;
-  --color-on-surface-variant: #3f484a;
-  --color-inverse-surface: #2e3131;
-  --color-inverse-on-surface: #eff1f1;
+  --color-on-primary-fixed: #00201C;
+  --color-on-primary-fixed-variant: #004A42;
 
-  --color-outline: #6f797a;
-  --color-outline-variant: #bfc8c9;
+  --color-inverse-primary: #8FCFC5;
 
-  --color-background: #f8fafa;
-  --color-on-background: #191c1d;
 
-  --color-error: #ba1a1a;
-  --color-on-error: #ffffff;
-  --color-error-container: #ffdad6;
-  --color-on-error-container: #93000a;
+  /* =========================================
+     SECONDARY COLORS
+     ========================================= */
+
+  --color-secondary: #4F6964;
+  --color-on-secondary: #FFFFFF;
+
+  --color-secondary-container: #D5E8E3;
+  --color-on-secondary-container: #344B47;
+
+  --color-secondary-fixed: #D5E8E3;
+  --color-secondary-fixed-dim: #B9CCC8;
+
+  --color-on-secondary-fixed: #0C1D1A;
+  --color-on-secondary-fixed-variant: #3A514D;
+
+
+  /* =========================================
+     MAROON ACCENT
+     ========================================= */
+
+  --color-tertiary: #7A1648;
+  --color-on-tertiary: #FFFFFF;
+
+  --color-tertiary-container: #92295C;
+  --color-on-tertiary-container: #FFD9E5;
+
+  --color-tertiary-fixed: #FFD9E5;
+  --color-tertiary-fixed-dim: #F5B8CB;
+
+  --color-on-tertiary-fixed: #320016;
+  --color-on-tertiary-fixed-variant: #651038;
+
+
+  /* =========================================
+     SURFACE COLORS
+     ========================================= */
+
+  --color-surface: #F7FAF9;
+  --color-surface-dim: #D7DEDC;
+  --color-surface-bright: #F7FAF9;
+
+  --color-surface-variant: #E1EAE7;
+
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F0F5F3;
+  --color-surface-container: #E8F1EF;
+  --color-surface-container-high: #DFEAE7;
+  --color-surface-container-highest: #D6E3E0;
+
+  --color-surface-tint: #00594F;
+
+
+  /* =========================================
+     TEXT COLORS
+     ========================================= */
+
+  --color-on-surface: #12332F;
+  --color-on-surface-variant: #526763;
+
+  --color-inverse-surface: #12332F;
+  --color-inverse-on-surface: #F0F6F4;
+
+
+  /* =========================================
+     OUTLINE / BORDER COLORS
+     ========================================= */
+
+  --color-outline: #6B7E7A;
+  --color-outline-variant: #B9C9C5;
+
+
+  /* =========================================
+     BACKGROUND COLORS
+     ========================================= */
+
+  --color-background: #F7FAF9;
+  --color-on-background: #12332F;
+
+
+  /* =========================================
+     ERROR COLORS
+     ========================================= */
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+
+  /* =========================================
+     CUBBE LOGO COLORS
+     ========================================= */
 
   --color-cube-red: #FF0000;
   --color-cube-green: #00FF00;
   --color-cube-blue: #0000FF;
-  --color-text-main: #1A2E35;
-  --color-text-muted: #5F7D8A;
-  --color-surface-glass: rgba(255, 255, 255, 0.7);
+
+
+  /* =========================================
+     CUSTOM CUBBE TEXT COLORS
+     ========================================= */
+
+  --color-text-main: #12332F;
+  --color-text-muted: #647773;
+
+  --color-surface-glass: rgba(255, 255, 255, 0.78);
+
+
+  /* =========================================
+     FONTS
+     ========================================= */
 
   --font-manrope: Manrope, sans-serif;
   --font-jakarta: "Plus Jakarta Sans", sans-serif;
 
+
+  /* =========================================
+     SPACING
+     ========================================= */
+
   --spacing-gutter: 24px;
   --spacing-section-padding: 80px;
   --spacing-container-max: 1280px;
+
   --spacing-stack-sm: 8px;
   --spacing-stack-md: 16px;
   --spacing-stack-lg: 32px;
+
   --spacing-margin-mobile: 16px;
 }
+
+
+/* =========================================
+   GLOBAL HTML
+   ========================================= */
 
 html {
   scroll-behavior: smooth;
 }
+
+
+/* =========================================
+   BODY
+   ========================================= */
 
 body {
   background-color: var(--color-background);
@@ -87,89 +175,269 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, h5, h6 {
+
+/* =========================================
+   HEADINGS
+   ========================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-manrope);
   letter-spacing: -0.015em;
 }
 
+
+/* =========================================
+   GLASS CARD
+   ========================================= */
+
 .glass-card {
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.86);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  box-shadow: 0 8px 32px 0 rgba(0, 67, 73, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.55);
+
+  box-shadow:
+    0 8px 32px rgba(0, 89, 79, 0.08);
 }
+
+
+/* =========================================
+   GLASS NAVIGATION
+   ========================================= */
 
 .glass-nav {
-  background: rgba(255, 255, 255, 0.8);
+  background: rgba(247, 250, 249, 0.88);
+
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(191, 200, 201, 0.3);
+
+  border-bottom: 1px solid rgba(185, 201, 197, 0.35);
 }
 
+
+/* =========================================
+   HERO PATTERN
+   ========================================= */
+
 .hero-pattern {
-  background-color: #ffffff;
-  background-image: radial-gradient(#8fd1d9 1px, transparent 1px);
+  background-color: #F7FAF9;
+
+  background-image:
+    radial-gradient(
+      #8FCFC5 1px,
+      transparent 1px
+    );
+
   background-size: 24px 24px;
 }
 
-.hide-scrollbar::-webkit-scrollbar {
-  display: none;
-}
-.hide-scrollbar {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
+
+/* =========================================
+   DARK GREEN SECTION HELPER
+   ========================================= */
+
+.section-dark {
+  background-color: #00594F;
+  color: #FFFFFF;
 }
 
+
+/* =========================================
+   DEEP GREEN SECTION HELPER
+   ========================================= */
+
+.section-deep-green {
+  background-color: #00483F;
+  color: #FFFFFF;
+}
+
+
+/* =========================================
+   LIGHT MINT SECTION HELPER
+   ========================================= */
+
+.section-mint {
+  background-color: #E8F1EF;
+  color: #12332F;
+}
+
+
+/* =========================================
+   MAROON ACCENT HELPER
+   ========================================= */
+
+.accent-maroon {
+  color: #7A1648;
+}
+
+
+/* =========================================
+   IMAGE OVERLAY
+   ========================================= */
+
+.image-overlay-green {
+  background:
+    linear-gradient(
+      135deg,
+      rgba(0, 72, 63, 0.88),
+      rgba(0, 89, 79, 0.55),
+      rgba(122, 22, 72, 0.35)
+    );
+}
+
+
+/* =========================================
+   DARK IMAGE OVERLAY
+   ========================================= */
+
+.image-overlay-dark {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 72, 63, 0.10) 0%,
+      rgba(0, 72, 63, 0.82) 100%
+    );
+}
+
+
+/* =========================================
+   MAROON + GREEN GRADIENT
+   ========================================= */
+
+.brand-gradient {
+  background:
+    linear-gradient(
+      135deg,
+      #00483F 0%,
+      #00594F 55%,
+      #7A1648 100%
+    );
+}
+
+
+/* =========================================
+   HOVER / INTERACTION
+   ========================================= */
+
+.brand-hover {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.brand-hover:hover {
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   ARTICLE CONTENT
+   ========================================= */
+
 .article-content {
-  color: #3f484a;
+  color: #526763;
   font-size: 1.05rem;
   line-height: 1.75;
 }
 
+
+/* Article H2 */
+
 .article-content h2 {
-  color: #004349;
+  color: #00594F;
+
   font-size: 1.5rem;
   font-weight: 700;
+
   margin-top: 2rem;
   margin-bottom: 0.75rem;
+
   font-family: var(--font-manrope);
 }
 
+
+/* Article H3 */
+
 .article-content h3 {
-  color: #191c1d;
+  color: #12332F;
+
   font-size: 1.25rem;
   font-weight: 700;
+
   margin-top: 1.5rem;
   margin-bottom: 0.5rem;
+
   font-family: var(--font-manrope);
 }
+
+
+/* Article Paragraph */
 
 .article-content p {
   margin-bottom: 1.25rem;
 }
 
+
+/* Article Lists */
+
 .article-content ul {
   list-style-type: disc;
+
   padding-left: 1.5rem;
   margin-bottom: 1.25rem;
+
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
 }
 
+
+/* =========================================
+   MATERIAL SYMBOLS
+   ========================================= */
+
 .material-symbols-outlined {
   font-family: 'Material Symbols Outlined';
+
   font-weight: normal;
   font-style: normal;
+
   font-size: 24px;
   line-height: 1;
+
   letter-spacing: normal;
   text-transform: none;
+
   display: inline-block;
+
   white-space: nowrap;
   word-wrap: normal;
+
   direction: ltr;
+
   -webkit-font-feature-settings: 'liga';
   -webkit-font-smoothing: antialiased;
+}
+
+
+/* =========================================
+   HIDE SCROLLBAR
+   ========================================= */
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
